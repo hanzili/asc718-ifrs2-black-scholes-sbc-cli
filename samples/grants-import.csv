@@ -1,0 +1,11 @@
+grant_number,grantee_name,award_type,department,grant_date,vesting_start,shares_granted,strike_price,grant_date_fmv,expected_term,volatility,risk_free_rate,dividend_yield,vesting_schedule,termination_date,shares_exercised
+OPT-2024-001,VP Engineering (ISO),ISO,RD,2024-01-15,2024-01-01,180000,2.40,2.40,6.08,65.00%,4.10%,0.00%,4yr_1yr_cliff,,30000
+OPT-2024-002,Chief Revenue Officer (NSO),NSO,SM,2024-04-01,2024-04-01,145000,2.40,2.40,6.08,65.00%,4.20%,0.00%,4yr_1yr_cliff,,25000
+OPT-2025-003,Principal ML Architect (ISO),ISO,RD,2025-01-10,2025-01-01,115000,4.50,4.50,6.08,62.00%,4.30%,0.00%,4yr_1yr_cliff,,0
+OPT-2025-004,VP Finance & Controller (NSO),NSO,GA,2025-03-01,2025-03-01,90000,4.50,4.50,6.08,62.00%,4.30%,0.00%,4yr_1yr_cliff,,12000
+OPT-2025-005,Director Cloud Ops (ISO),ISO,COGS,2025-07-01,2025-07-01,60000,4.50,4.50,6.08,62.00%,4.25%,0.00%,4yr_1yr_cliff,,0
+OPT-2026-006,Enterprise AE — Terminated Pre-Cliff (NSO),NSO,SM,2026-01-15,2026-01-01,45000,6.00,6.00,6.08,60.00%,4.35%,0.00%,4yr_1yr_cliff,2026-09-30,0
+OPT-2026-007,Staff Backend Eng — 1-Yr Cliff Grant (ISO),ISO,RD,2026-02-01,2026-02-01,75000,6.00,6.00,6.08,60.00%,4.35%,0.00%,4yr_1yr_cliff,,0
+RSU-2026-008,Chief Product Officer (RSU),RSU,RD,2026-01-05,2026-01-01,50000,0.00,6.00,4.00,60.00%,4.35%,0.00%,4yr_annual,,12500
+RSU-2026-009,General Counsel (RSU),RSU,GA,2026-04-01,2026-04-01,32000,0.00,6.40,4.00,60.00%,4.35%,0.00%,4yr_1yr_cliff,,0
+OPT-2026-010,Head of Customer Success (NSO),NSO,COGS,2026-07-01,2026-07-01,52000,6.80,6.80,6.08,58.00%,4.40%,0.00%,4yr_1yr_cliff,,0

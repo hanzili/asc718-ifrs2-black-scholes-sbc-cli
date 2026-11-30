@@ -1,0 +1,39 @@
+{
+  "name": "asc718-ifrs2-black-scholes-sbc-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency, 100% offline Node.js CLI & ESM library for ASC 718 & IFRS 2 Stock-Based Compensation: Black-Scholes-Merton (BSM) Fair Value & Greeks (Delta/Vega/Theta), SEC SAB 107/110 Simplified Expected Term, Straight-Line vs. IFRS 2/FIN 28 Graded integer-cent waterfall ($0.00 tie-out), ASU 2016-09 forfeiture true-ups, ASC 718-10-50-2 Audit Footnote Rollforward, and balanced $0.00 Department SBC & DTA/Tax Windfall journal entries.",
+  "type": "module",
+  "main": "src/engine.mjs",
+  "exports": {
+    ".": "./src/engine.mjs"
+  },
+  "bin": {
+    "asc718": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "asc-718",
+    "ifrs-2",
+    "black-scholes",
+    "stock-compensation",
+    "equity",
+    "accounting",
+    "audit",
+    "cli",
+    "local-first",
+    "nodejs",
+    "zero-dependency"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://asc718.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/asc718-ifrs2-black-scholes-sbc-cli.git"
+  }
+}
